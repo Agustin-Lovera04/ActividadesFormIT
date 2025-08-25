@@ -1,0 +1,28 @@
+1. Git Flow en Proyectos Modernos
+El video critica Git Flow por ser complejo y burocrático. Investiga proyectos de software de código abierto o empresas que aún utilizan Git Flow. Analiza las razones por las que podrían preferir este flujo de trabajo, considerando el tamaño del equipo, la complejidad del proyecto y los requisitos de cumplimiento normativo. ¿En qué escenarios específicos crees que Git Flow podría seguir siendo una opción viable?
+
+Fuente:
+
+    https://blog.kinto-technologies.com/posts/2022-12-03-gitflow-en/
+
+KINTO Technologies es la empresa elegida para ejemplificar un uso profesional de GitFlow
+
+Razones por las que podrían utilizar GitFlow:
+
+KINTO, al ser parte de Toyota Group, es una empresa que dispone de una gran cantidad de dinero y equipos de trabajo enormes e internacionales.
+Por lo tanto, deduzco que es imposible trabajar de manera coordinada si no se busca una mecánica en común de trabajo.
+Según mencionan en el artículo, utilizan GitFlow en su desarrollo back-office.
+Buscando obtener ramas muy diferenciadas, entornos de trabajo independientes y un gran control sobre los deployments que se van ejecutando.
+
+Para resumir:
+
+Grandes equipos con funcionalidad específica
+
+Coordinación entre equipos
+
+Control estricto sobre los deployments y distintos estados del proyecto.
+
+-------------------------------------------------------------------------------
+
+Creo que GitFlow es una opción muy buena para proyectos de alta complejidad, que requieren de muchas personas trabajando en distintas etapas y funcionalidades en paralelo.
+Para que esto funcione correctamente, inevitablemente se necesita buscar una coordinación o una mecánica general; por lo tanto, a pesar de su dificultad y burocracia, creo que a medida que el proyecto escala y se complejiza, también aumenta la conveniencia de usar este flujo.
